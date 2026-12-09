@@ -1,0 +1,25 @@
+Win11Launcher/
+├── .github/workflows/build.yml
+├── app/
+│   ├── build.gradle.kts
+│   └── src/main/
+│       ├── AndroidManifest.xml
+│       ├── res/
+│       │   ├── drawable/ic_launcher_win.xml
+│       │   ├── values/strings.xml
+│       │   ├── values/themes.xml
+│       │   └── xml/file_paths.xml
+│       └── java/com/win11/launcher/
+│           ├── MainActivity.kt
+│           ├── model/LauncherModels.kt
+│           ├── utils/SystemHelper.kt
+│           └── ui/
+│               ├── theme/WinTheme.kt
+│               └── components/
+│                   ├── TopBarAndClock.kt
+│                   ├── LeftDockAndTaskbar.kt
+│                   ├── StartMenu.kt
+│                   └── ThisPcWindow.kt
+├── build.gradle.kts
+├── gradle.properties
+└── settings.gradle.kts
